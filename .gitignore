@@ -1,0 +1,55 @@
+# d0t gitignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Google Drive
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Execution files (safety)
+*.exe
+*.app
+*.command
+*.sh
+*.bat
+*.js
+*.py
+*.docm
+*.xlsm
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
